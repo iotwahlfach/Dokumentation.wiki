@@ -1,4 +1,4 @@
-# Willkommen zur unserem Wiki für das Projekt Smarte Parkboxen
+# Willkommen zu unserem Wiki über das Projekt **Smarte Parkboxen**
 
 Im Rahmen des Wahlfachs _Internet of Things (IoT)_ des SCM-Studiengangs durften wir zwei Tage an einem Hackathon am HHZ in Böblingen arbeiten. Dafür wurde uns eine Problemstellung in der Vorlesung vorgestellt, die wir uns als Team zur Aufgabe gemacht und dafür einen Minimum Viable Product (MVP) entwickelt haben. 
 
