@@ -4,6 +4,6 @@ Im Rahmen des Wahlfachs _Internet of Things (IoT)_ des SCM-Studiengangs durften 
 
 In dem Anwendungsprojekt geht es um ein Problem der Supermarktkette _Kaufland_. Die Einzelhandelskette überwacht aktuell die Füllstände der einzelnen Parkboxen für die Einkaufswägen mittels eines Systems. Tritt der Fall auf, dass einer der Parkboxen überfüllt bzw. leer ist, wird ein Kaufland-Mitarbeiter informiert, der sich darum kümmert das Gleichgewicht zwischen den Boxen wiederherzustellen. 
 
-Um hierbei den Kaufland-Mitarbeiter zu entlasten, haben wir uns ein Konzept ausgedacht, um den Kunden zum _mitarbeitenden Akteur_ für Kaufland zu machen. Dies bedeutet der Kunde wird dazu animiert die Einkaufswägen an der richtigen Parkbox zu entnehmen und wieder zurückzubringen. Inwiefern dieses Problem gelöst wird und wie unser Konzept dafür aussieht, stellen wir euch in diesem Wiki vor. 
+Um hierbei den Kaufland-Mitarbeiter zu entlasten, haben wir uns ein Konzept ausgedacht, um den Kunden zum _mitarbeitenden Akteur_ für Kaufland zu machen. Dies bedeutet, der Kunde wird dazu animiert die Einkaufswägen an der richtigen Parkbox zu entnehmen und wieder zurückzubringen. Inwiefern dieses Problem gelöst wird und wie unser Konzept dafür aussieht, stellen wir euch in diesem Wiki vor. 
 
 Viel Spaß beim Lesen!
